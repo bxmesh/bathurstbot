@@ -20,10 +20,11 @@ backups:
   # VolSync's restic mover, one Job per volume (backups.volumes in values.yaml). No requests.
   # review: dmz-bathurstbot/volsync-src-bathurstbot-data/restic
   moverResources:
-    limits: {cpu: "2", memory: 2Gi}
+    requests: {cpu: 20m, memory: 96Mi}
+    limits: {cpu: "690m", memory: 224Mi}
   restoreTest:
     # Not measured yet (no run in the 8 December 2026 review's window).
     # review: dmz-bathurstbot/restore-test-bathurstbot-data/restore-test
     resources:
-      requests: {cpu: 100m, memory: 256Mi}
+      requests: {cpu: 25m, memory: 256Mi}
       limits: {cpu: "2", memory: 2Gi}
