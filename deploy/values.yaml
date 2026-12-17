@@ -9,7 +9,7 @@ bathurstbot:
   enabled: true
   image:
     repository: ghcr.io/bxmesh/bathurstbot/bathurstbot
-    tag: "74d26c0e75b4c6f984fd8d2958774933455fd24f"  # CI writes the commit SHA here, on the pull request that changed bathurstbot/ (O14)
+    tag: "dd91e4d67012c791063db05f9dfc76e813858b51"  # CI writes the commit SHA here, on the pull request that changed bathurstbot/ (O14)
   # Its requests and limits are in resources.yaml.
   # The liveness probe: fails when nothing has come from the companion for staleSeconds (the
   # file LinkWatch touches; keep both equal to [LinkWatch] in bathurstbot/local/config.ini).
