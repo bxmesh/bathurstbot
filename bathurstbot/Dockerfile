@@ -4,7 +4,7 @@
 # meshcore-bot v1.3.0, upstream's own published image, pinned by digest (ghcr.io, read 8 December
 # 2026; its org.opencontainers.image.revision label is 9959ac8, the v1.3.0 tag's commit). An update
 # is a pull request with its changelog, risks and rollback: change both lines together.
-FROM ghcr.io/agessaman/meshcore-bot:1.3.0@sha256:621ace4794e7a8df67f005d13d97ad4c09fb9c092daefa8e4b03e5fd3d52d513
+FROM ghcr.io/agessaman/meshcore-bot:1.3.1@sha256:4b851e9aa84dce053de8b54349f95bbd5933259bef0ce10307a45fa0adc6be85
 
 # Ours, owned by root and read-only to the bot: the config template (the entrypoint renders it at
 # each start), the plugins, merged into upstream's /app/local, and the data they read.
